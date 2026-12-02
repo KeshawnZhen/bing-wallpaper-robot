@@ -1,1 +1,1 @@
-export default [["OHR.EmperorAntarctica_EN-US6872270978",20261201,"Home of the emperors","Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)","bcc9db"]];
+export default [["OHR.EmperorAntarctica_EN-US6872270978",20261201,"Home of the emperors","Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)","bcc9db"],["OHR.ValettaSunrise_EN-US6993641480",20261202,"Dawn over Valletta","The historic city of Valletta, Malta (© RudyBalasko/Getty Images)","887388"]];

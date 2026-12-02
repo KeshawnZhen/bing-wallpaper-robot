@@ -1,10 +1,10 @@
 {
   "version": "2.0",
   "schemaVersion": 2,
-  "dataVersion": "md5:f4b5837eaa7ec0fe185490879ca7c6f6",
-  "generatedAt": "2026-12-01T08:10:55.790Z",
-  "lastModified": "2026-12-01T08:10:55.790Z",
-  "totalWallpapers": 2093,
+  "dataVersion": "md5:b071e453d13df4a3e324e2d59a7c9cc7",
+  "generatedAt": "2026-12-02T14:43:43.430Z",
+  "lastModified": "2026-12-02T14:43:43.430Z",
+  "totalWallpapers": 2094,
   "chunks": {
     "2020-12": {
       "version": "md5:d5691d9ef07e146bc9529c594f4d7845",
@@ -528,25 +528,25 @@
     },
     "2026-11": {
       "version": "md5:df11b3ded60bf2b2ff86d4bc90c2b7b6",
-      "updatedAt": "2026-12-01T08:10:55.780Z",
-      "isChanged": true,
+      "updatedAt": null,
+      "isChanged": false,
       "recordCount": 30,
       "checksum": "md5:ebda18edb37bcbaf2730c12801af9d35",
-      "previousHash": "f311f32bd599b36417041934af8106b6"
+      "previousHash": "df11b3ded60bf2b2ff86d4bc90c2b7b6"
     },
     "2026-12": {
-      "version": "md5:6e328c3c6cf1ce072d42cff4ddc879c9",
-      "updatedAt": "2026-12-01T08:10:55.781Z",
+      "version": "md5:3cb5e82bddc7a00992996b8bc585f175",
+      "updatedAt": "2026-12-02T14:43:43.421Z",
       "isChanged": true,
-      "recordCount": 1,
-      "checksum": "md5:26c58270db04e096d866af1fba88c4a6",
-      "previousHash": null
+      "recordCount": 2,
+      "checksum": "md5:f073aee72aec02f070a969a7613c3b43",
+      "previousHash": "6e328c3c6cf1ce072d42cff4ddc879c9"
     }
   },
   "stats": {
-    "total": 2093,
-    "changedChunks": 2,
-    "unchangedChunks": 65,
+    "total": 2094,
+    "changedChunks": 1,
+    "unchangedChunks": 66,
     "colors": [
       {
         "name": "010101",
@@ -592,7 +592,7 @@
     "byMonth": [
       {
         "month": "2026-12",
-        "count": 1
+        "count": 2
       },
       {
         "month": "2026-11",
@@ -931,6 +931,6 @@
   ],
   "latestMonth": "2026-12",
   "oldestMonth": "2020-12",
-  "allJsVersion": "md5:efa3ef19844009c330a0f53834bd6be0",
+  "allJsVersion": "md5:01c0fd6e3a988e538b9c15124d43553b",
   "updateLog": []
 }

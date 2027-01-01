@@ -1,10 +1,10 @@
 {
   "version": "2.0",
   "schemaVersion": 2,
-  "dataVersion": "md5:bf64c7b1ad511350748357b2023b28a8",
-  "generatedAt": "2026-12-31T22:58:44.644Z",
-  "lastModified": "2026-12-31T22:58:44.644Z",
-  "totalWallpapers": 2123,
+  "dataVersion": "md5:b82231fc49aaae30f1251e256fcd18bd",
+  "generatedAt": "2027-01-01T23:01:36.888Z",
+  "lastModified": "2027-01-01T23:01:36.888Z",
+  "totalWallpapers": 2124,
   "chunks": {
     "2020-12": {
       "version": "md5:d5691d9ef07e146bc9529c594f4d7845",
@@ -536,17 +536,25 @@
     },
     "2026-12": {
       "version": "md5:c5314c871cadfd2c6b4e74854fd3cbbd",
-      "updatedAt": "2026-12-31T22:58:44.632Z",
-      "isChanged": true,
+      "updatedAt": null,
+      "isChanged": false,
       "recordCount": 31,
       "checksum": "md5:c5347c35827b2361627eaf7d550be9ef",
-      "previousHash": "98697104132aa2c2f2b8a1c70985e934"
+      "previousHash": "c5314c871cadfd2c6b4e74854fd3cbbd"
+    },
+    "2027-01": {
+      "version": "md5:55c84c841896022167cf49c33549b73a",
+      "updatedAt": "2027-01-01T23:01:36.878Z",
+      "isChanged": true,
+      "recordCount": 1,
+      "checksum": "md5:cf87dea52a2ae404bcf61b0cf72a94c9",
+      "previousHash": null
     }
   },
   "stats": {
-    "total": 2123,
+    "total": 2124,
     "changedChunks": 1,
-    "unchangedChunks": 66,
+    "unchangedChunks": 67,
     "colors": [
       {
         "name": "010101",
@@ -554,6 +562,10 @@
       },
       {
         "name": "070707",
+        "count": 2
+      },
+      {
+        "name": "4d4938",
         "count": 2
       },
       {
@@ -583,13 +595,13 @@
       {
         "name": "110616",
         "count": 1
-      },
-      {
-        "name": "111526",
-        "count": 1
       }
     ],
     "byMonth": [
+      {
+        "month": "2027-01",
+        "count": 1
+      },
       {
         "month": "2026-12",
         "count": 31
@@ -861,6 +873,7 @@
     ]
   },
   "monthList": [
+    "2027-01",
     "2026-12",
     "2026-11",
     "2026-10",
@@ -929,8 +942,8 @@
     "2021-01",
     "2020-12"
   ],
-  "latestMonth": "2026-12",
+  "latestMonth": "2027-01",
   "oldestMonth": "2020-12",
-  "allJsVersion": "md5:756880e47b2f1ed6ce4a80bf4a9c5e47",
+  "allJsVersion": "md5:153cc318956e8929068bda8aac35d394",
   "updateLog": []
 }
